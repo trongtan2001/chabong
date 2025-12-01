@@ -8,31 +8,31 @@ Version: 3.0
 
 /*************** ADD CUSTOM CSS HERE.   ***************/
 .col-breadcrumb {
-	padding-bottom: 0px;
+  padding-bottom: 0px;
 }
 .widget.widget_block,
 .widget.flatsome_recent_posts {
-	border: 1px solid #e3e5ec;
-	padding: 20px;
+  border: 1px solid #e3e5ec;
+  padding: 20px;
 }
 .post-sidebar {
-	padding-left: 0 !important;
+  padding-left: 0 !important;
 }
 .wp-block-group span,
 .widget.flatsome_recent_posts .widget-title {
-	display: flex;
-	justify-content: center;
-	font-size: 18px;
-	font-weight: 600;
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
 }
 .wp-block-group .is-divider,
 .widget.flatsome_recent_posts .is-divider {
-	background-color: #000;
-	height: 2px;
-	max-width: 100%;
+  background-color: #000;
+  height: 2px;
+  max-width: 100%;
 }
 .blog-single .comments-area {
-	display: none;
+  display: none;
 }
 .item-slide-list-icon-top > .col-inner {
   width: 170px;
@@ -42,7 +42,43 @@ Version: 3.0
   margin-right: auto !important;
   margin-left: auto !important;
 }
-
+.section-banner-about,
+.section-home-feature {
+  background-image: url(//theme.hstatic.net/200000486829/1000840181/14/bg_home_feature.jpg?v=425);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  background-color: #ececec;
+  position: relative;
+}
+.section-home-feature {
+  background-image: url(http://localhost/chabong/wp-content/uploads/2025/11/bg_home_feature.png);
+}
+.section-banner-about {
+  background-image: url(http://localhost/chabong/wp-content/uploads/2025/11/img_banner_center.png);
+}
+.box-blog-post .box-image::before,
+.box-blog-post .box-image::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  top: 0;
+  transition: all 900ms ease 0s;
+  z-index: 1;
+}
+.box-blog-post .box-image:hover:before {
+  background: rgba(255, 255, 255, 0.5) none repeat scroll 0 0;
+  bottom: 50%;
+  top: 50%;
+}
+.box-blog-post .box-image:hover:after {
+  background: rgba(255, 255, 255, 0.5) none repeat scroll 0 0;
+  left: 51%;
+  right: 50%;
+}
 .list-info {
   display: flex;
   list-style-type: none;
